@@ -291,13 +291,11 @@ Real-time implementation with software-defined radio
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 👨‍💻 Author
-Your Name
+Devika
 
-GitHub: @yourusername
+GitHub: @devikapmenon
 
-LinkedIn: Your LinkedIn
 
-Email: your.email@example.com
 
 🙏 Acknowledgments
 Qualcomm Technologies for inspiring the project focus on practical modem systems
